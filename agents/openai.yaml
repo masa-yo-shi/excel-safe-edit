@@ -1,0 +1,14 @@
+interface:
+  display_name: Excel Safe Edit
+  short_description: Inspect, approve, edit, and verify Excel workbooks safely
+  default_prompt: Inspect the Excel workbook and propose a verified cell-level editing
+    plan before changing anything.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true
